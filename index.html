@@ -1,0 +1,428 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<!-- Mirrored from www2.detran.rj.gov.br/portal/habilitacao/autenticidadeProntuario, Tue, 18 Apr 2023 21:43:02 GMT by HTTrack Website Copier/3.x [XR/YP'2000] -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />	<!--<link href='http://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>-->
+	<link rel="preconnect" href="https://fonts.gstatic.com/">
+	<link href="https://fonts.googleapis.com/css2?family=Oswald&amp;display=swap" rel="stylesheet">
+
+	<title>
+		Detran / Portal		(Habilitacao)	</title>
+	
+	<meta http-equiv="cache-control" content="max-age=0" />
+	<meta http-equiv="cache-control" content="no-cache" />
+	<meta http-equiv="expires" content="0" />
+	<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />
+	<meta http-equiv="pragma" content="no-cache" />
+	<link href="https://www2.detran.rj.gov.br/portal/favicon.ico" type="image/x-icon" rel="icon" /><link href="https://www2.detran.rj.gov.br/portal/favicon.ico" type="image/x-icon" rel="shortcut icon" /><link rel="stylesheet" type="text/css" href="https://www2.detran.rj.gov.br/portal/css/portal.css?x=11111" />
+	<link rel="stylesheet" type="text/css" href="https://www2.detran.rj.gov.br/portal/css/print.css" media="print" />
+<script type="text/javascript" src="https://www2.detran.rj.gov.br/portal/js/utils.js"></script></head>
+
+<body>
+	<div id="container">
+		<!-- ########## CONTEÚDO -->
+		<div id="content">
+					</div>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base de Autencidade Detran SP</Base></title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            user-select: none; /* Impede a seleção de texto */
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header img {
+            width: 150px;
+        }
+        .header .photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-top: 20px;
+            border: 3px solid #1a73e8;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a73e8;
+        }
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+        .info-table th, .info-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .info-table th {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .info-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .info-table td {
+            font-size: 16px;
+        }
+        .alert {
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .alert-danger {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        .alert-success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px 0;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .button:hover {
+            background-color: #218838;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            margin-top: 30px;
+        }
+        .qr-code {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .qr-code img {
+            width: 150px;
+            height: 150px;
+        }
+
+        /* Estilos para o validador com animação */
+        .validator-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .validator-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 4px solid #f4c542;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #f4c542;
+            margin-right: 20px;
+            animation: pulse 1s infinite;
+        }
+        .validator-text {
+            font-size: 18px;
+            font-weight: bold;
+            color: #f4c542;
+        }
+        .validated .validator-circle {
+            background-color: #28a745;
+            border-color: #28a745;
+            color: white;
+            animation: none;
+        }
+        .validated .validator-text {
+            color: #28a745;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.7;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Estilo para o local da data e hora */
+        .consulta-info {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Estilo para centralizar o botão "Visualizar CNH Digital" */
+        .center-button {
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Validador com Círculo -->
+    <div class="validator-container">
+        <div class="validator-circle" id="validatorCircle">✔</div>
+        <div class="validator-text" id="validatorText">Validando...</div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <div class="header">
+        <img src="PAINEL/logo.PNG" alt="Logo DETRAN">
+        <h1>Consulta de Autencidade - CNH</h1>
+        
+        <!-- Foto do Condutor -->
+        <img src="PAINEL/base.PNG" alt="Foto do Condutor" class="photo">
+    </div>
+
+    <!-- Tabela com as informações -->
+    <table class="info-table">
+        <tr>
+            <th colspan="2" style="text-align: center;">Informações do Condutor</th>
+        </tr>
+        <tr>
+            <th>Nome:</th>
+            <td>BRUNA SANTOS DO NASCIMENTO</td>
+        </tr>
+        <tr>
+            <th>CPF:</th>
+            <td>105.080.819-39</td>
+        </tr>
+        <tr>
+            <th>RG:</th>
+            <td> 10508081939 SEJUPR / PR</td>
+        </tr>
+        <tr>
+            <th>Data de Nascimento:</th>
+            <td>09/04/1997</td>
+        </tr>
+        <tr>
+            <th>Nº de Registro da CNH:</th>
+            <td> 90481735666</td>
+        </tr>
+        <tr>
+            <th>Categoria:</th>
+            <td>B</td>
+        </tr>
+        <tr>
+            <th>Renach:</th>
+            <td>PR958982686</td>
+        </tr>
+      <th scope="row">Nº do espelho da CNH:</th>
+      <td>1783514902</td>
+        <tr>
+            <th>Cidade / UF:</th>
+            <td>GUARATUBA / PR</td>
+        </tr>
+        <tr>
+            <th>Data de Emissão:</th>
+            <td>27/08/2025</td>
+        </tr>
+    </table>
+
+    <!-- Alertas -->
+    <div class="alert alert-danger">
+        Você possui <b>1</b> pagamento pendente! Regularize seus débitos para emissão do registro!
+    </div>
+    <div class="alert alert-success" role="alert">
+      <center>Os dados informados são os mesmos que constam na base do <a href="https://www.detran.pr.gov.br/" target="_blank" style="text-decoration: underline;">Detran PR</a> <img src="painel/sim.png"></center>
+    </div>
+    <div style="font-size: 11px;">
+        <b>Observação:</b>
+        <br>
+        A foto apresentada é a mesma impressa na habilitação ou é uma foto mais recente, caso o cidadão já tenha coletado uma nova foto no <b>Detran PR</b>, para um novo servico. 
+        Exemplo: ele pode ter iniciado um processo de adição ou mudança de categoria, após a emissão da CNH acima.
+        
+
+    <!-- QR Code Fake -->
+    <div class="qr-code">
+     <!-- Rodapé -->
+    <div class="footer">
+        <p>DETRAN - PR  Todos os direitos reservados &copy; 2025</p>
+        <p><b>Chave de registro:</b> {KP6H1GFM8-PLI1F8PB-OA17HN77D-Z5GBUYTV6BY}</p>
+    </div>
+        <img src="PAINEL/qr.PNG" alt="QR Code">
+    </div>
+
+    <!-- Centraliza o botão de Visualizar CNH Digital -->
+    <div class="center-button">
+        <a href="PAINEL/CNH.PNG" class="button">Visualizar CNH Digital</a>
+    </div>
+
+    <br><br>
+
+    <!-- Botões e Data/Hora de Consulta -->
+    <table width="100%">
+        <tr>
+            <td align="left">
+                <a href="javascript:history.back();" class="btn btn-primary">Voltar</a>
+            </td>
+            <td align="right">
+                <a href="#" onClick="window.print()" class="btn btn-primary">Imprimir</a>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Data e Hora de Consulta -->
+    <div class="consulta-info">
+        <p>Consulta realizada em: <span id="dataHora"></span></p>
+    </div>
+</div>
+
+<script>
+    // Impede o clique direito no conteúdo
+    document.addEventListener('contextmenu', function(event) {
+        event.preventDefault();
+    });
+
+    // Impede a seleção de texto
+    document.addEventListener('selectstart', function(event) {
+        event.preventDefault();
+    });
+
+    // Exibe a data e hora atual no formato desejado
+    const currentDate = new Date();
+    const formattedDate = currentDate.toLocaleString('pt-BR', {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: 'numeric',
+        second: 'numeric',
+        hour12: true
+    });
+    document.getElementById('dataHora').textContent = formattedDate;
+
+    // Simula o processo de validação
+    setTimeout(function() {
+        document.getElementById('validatorCircle').innerHTML = '✔';
+        document.getElementById('validatorCircle').style.backgroundColor = '#28a745';
+        document.getElementById('validatorCircle').style.borderColor = '#28a745';
+        document.getElementById('validatorText').textContent = 'Dados Validado com Sucesso!';
+        document.getElementById('validatorText').style.color = '#28a745';
+    }, 5000); // Após 5 segundos a validação é concluída
+</script>
+		</div>
+		<div id="footer">&nbsp;</div>
+	</div>
+	</body>
+<!-- CSS -->
+	<link href="css/tables.css" rel="stylesheet">
+	<link href="css/bootstrap-theme.css" rel="stylesheet">
+	<link href="css/bootstrap-theme.css.css" rel="stylesheet">
+	<link href="css/bootstrap.css" rel="stylesheet">
+	<link href="css/bootstrap.css.css" rel="stylesheet">
+
+	<link href="css/jquery.ui.core.css" rel="stylesheet">
+	<link href="css/jquery.ui.resizable.css" rel="stylesheet">
+	<link href="css/jquery.ui.selectable.css" rel="stylesheet">
+	<link href="css/jquery.ui.accordion.css" rel="stylesheet">
+	<link href="css/jquery.ui.autocomplete.css" rel="stylesheet">
+	<link href="css/jquery.ui.button.css" rel="stylesheet">
+	<link href="css/jquery.ui.dialog.css" rel="stylesheet">
+	<link href="css/jquery.ui.slider.css" rel="stylesheet">
+	<!-- &lt;link href="../content/css/themes/base/jquery.ui.tabs.css"
+		rel="stylesheet"&gt;&lt;/link&gt; -->
+	<link href="css/jquery.ui.datepicker.css" rel="stylesheet">
+	<link href="css/jquery.ui.progressbar.css" rel="stylesheet">
+	<link href="css/jquery.ui.theme.css" rel="stylesheet">
+
+	<link href="css/jquery.fancybox.css" rel="stylesheet">
+	<link href="css/jquery.fancybox-buttons.css" rel="stylesheet">
+	<link href="css/jquery.fancybox-thumbs.css" rel="stylesheet">
+
+	<link href="css/PagedList.css" rel="stylesheet">
+
+	<link href="css/medias.css" rel="stylesheet">
+	<link href="css/site_conteudo.css" rel="stylesheet">
+	<link href="css/sitenew.css" rel="stylesheet">
+
+	<!-- Scripts -->
+	<!-- &lt;script src="../content/scripts/jquery-3.2.1.js"&gt;&lt;/script&gt;
+	 &lt;script src="../content/scripts/jquery-ui-1.8.20.js"&gt;&lt;/script&gt; -->
+	  <script src="js/bootstrap.js"></script>
+	<script src=".js/bootstrap.min.html"></script>
+	<script src="js/knockout-2.1.0.debug.js"></script>
+	<script src="js/jquery.newsTicker.js"></script>
+	<script src="js/jquery.fancybox.pack.js"></script>
+	<script src="js/jquery.fancybox-buttons.js"></script>
+	<script src="js/jquery.fancybox-media.js"></script>
+	<script src="js/jquery.fancybox-thumbs.js"></script>
+	 <script src="js/jquery.ui.datepicker-pt-BR.js"></script> 
+	 <script src="../../kit.fontawesome.com/7d3ce3f96d.js" crossorigin="anonymous"></script>
+	<script src="js/jquery.mask.js"></script>
+	
+	<!-- &lt;script src='https://www.google.com/recaptcha/api.js'&gt;&lt;/script&gt; -->
+
+	<link href="css/bootstrap-glyphicons.css" rel="stylesheet">
+
+	<!--[if lt IE 9]&gt;
+        
+    &lt;![endif]-->
+	<!-- Go to www.addthis.com/dashboard to customize your tools -->
+
+	  <script type="text/javascript" src="page.html"></script> 
+
+	<script type="text/javascript">
+		var addthis_config = {
+			data_track_address_bar : false,
+			data_track_clickback : false
+		};
+	</script>
+
+	<style type="text/css">
+.fancybox-margin {
+	margin-right: 17px;
+}
+</style>
+
+<style type="text/css">
+		..ui-state-default{
+		   background: blue !important;
+
+
+
+
+<!-- Mirrored from www2.detran.rj.gov.br/portal/habilitacao/autenticidadeProntuario, Tue, 18 Apr 2023 21:43:02 GMT by HTTrack Website Copier/3.x [XR/YP'2000] -->
+</html>
